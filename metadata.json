@@ -1,0 +1,6 @@
+{
+  "name": "Exam Reporting Portal",
+  "description": "A comprehensive school examination reporting and grading portal with CA1 (10), CA2 (10), Midterm (20), and Exam (60) score entry and printable student report cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
